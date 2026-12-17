@@ -1,0 +1,7 @@
+SPECTRE STUDIO WEBSITE — DRAFT PACKAGE
+
+Before publication: replace [OPERATOR_NAME] and [SUPPORT_EMAIL] across terms.html, privacy.html and contact.html with real operator details. Review actual application data handling, retention, deletion, security, providers and applicable law; finalize the notices and remove draft markings only after confirmation. Do not claim production approval or functionality that has not been implemented.
+
+Upload index.html, terms.html, privacy.html, contact.html, style.css, logo.png and .nojekyll to the root of a NEW public GitHub repository named spectre-studio. Do not upload SPECTRE application source, databases or credentials. SETUP.txt is for your reference only.
+Settings > Pages > Deploy from a branch > main > /(root) > Save.
+Verify the site loads and all policy links work. In TikTok Production URL properties, use URL prefix verification and place the exact signature file TikTok provides at its required location. Do not submit Production until integration and policy requirements are met. Sandbox can be used first.
